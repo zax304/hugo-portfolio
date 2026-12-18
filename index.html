@@ -74,6 +74,10 @@
     .about-card { padding: 28px; border: 1px solid var(--line); background: linear-gradient(145deg, rgba(138,168,255,.10), rgba(255,255,255,.025)); border-radius: 20px; }
     .about-card h3 { margin: 0 0 10px; font-size: 1.2rem; }
     .about-card p { color: var(--muted); margin: 0; }
+    .project-list {
+  display: grid;
+  gap: 24px;
+}
     .project-card { overflow: hidden; border: 1px solid var(--line); background: var(--surface); border-radius: 22px; }
     .project-gallery {
       display: grid;
@@ -219,9 +223,10 @@
     <section id="work">
       <div class="wrap">
         <div class="section-head reveal">
-          <div><div class="eyebrow">Selected work</div><h2>Featured project.</h2></div>
-          <p class="section-note">A first project built to demonstrate a practical online shopping experience for a clothing business.</p>
+          <div><div class="eyebrow">Selected work</div><h2>Featured projects.</h2></div>
+          <p class="section-note">Two storefront concepts demonstrating different approaches to online retail and customer experience.</p>
         </div>
+        <div class="project-list">
         <article class="project-card reveal">
           <div class="project-gallery" aria-label="Screenshots of the clothing store website">
             <figure class="gallery-item">
@@ -267,10 +272,48 @@
               <p>A responsive storefront concept with a product catalogue managed through Google Sheets, live price and stock data, a shopping cart and WhatsApp-based ordering.</p>
               <div class="project-tags"><span>HTML & CSS</span><span>JavaScript</span><span>Google Sheets</span><span>Apps Script</span><span>WhatsApp ordering</span></div>
             </div>
-            <a class="button secondary project-link" href="#contact">Discuss a project ↗</a>
+           <a class="button secondary project-link"
+              href="https://zax304.github.io/FORME/"
+              target="_blank"
+              rel="noopener noreferrer">
+               View Live Storefront ↗
+            </a>
           </div>
         </article>
+         <!-- NOIRÉ PROJECT -->
+        <article class="project-card reveal">
+          <div class="project-info">
+            <div>
+              <h3>NOIRÉ Boutique</h3>
+              <p>
+                An editorial-style clothing boutique featuring product
+                browsing, category filters, product details, size and
+                colour selection, a shopping cart and WhatsApp checkout.
+              </p>
+
+              <div class="project-tags">
+                <span>HTML & CSS</span>
+                <span>JavaScript</span>
+                <span>Responsive design</span>
+                <span>Shopping cart</span>
+                <span>WhatsApp checkout</span>
+              </div>
+            </div>
+
+            <a class="button secondary project-link"
+               href="https://zax304.github.io/NOIRE/"
+               target="_blank"
+               rel="noopener noreferrer">
+              View Live Boutique ↗
+            </a>
+          </div>
+        </article>
+
       </div>
+    </div>
+  </section>
+      </div>
+    </div>
     </section>
 
     <section id="contact">
